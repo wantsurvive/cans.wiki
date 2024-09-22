@@ -1,5 +1,5 @@
 # Raspberry Pi OS 설치 및 실습 환경 구축 가이드
-
+<img width="50%" src="https://github.com/user-attachments/assets/de576e45-c7c4-44c1-853d-20a6fcc791bf"/>
 이 문서는 Raspberry Pi에 OS 설치, VNC 설정, 파이썬 가상환경 구축을 위한 단계별 가이드를 제공합니다.
 
 ## 준비물
