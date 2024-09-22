@@ -1,5 +1,8 @@
 # Raspberry Pi 기반 스마트 홈 자동화 시스템 프로젝트
 
+<img width="50%" src="https://github.com/wantsurvive/cans/issues/2#issue-2541026784"/>
+
+
 ## 1. 임베디드 시스템 프로젝트 목록
  Raspberry Pi를 활용한 스마트 홈 자동화 시스템 프로젝트들을 정리한 것입니다. 각 프로젝트는 Node-RED를 통해 제어되며, 다양한 센서와 디바이스가 포함됩니다.
 
