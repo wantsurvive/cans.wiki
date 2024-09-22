@@ -1,6 +1,6 @@
 # Raspberry Pi 기반 스마트 홈 자동화 시스템 프로젝트
 
-<img width="50%" src="https://github.com/wantsurvive/cans/issues/2#issue-2541026784"/>
+<img width="50%" src="https://github.com/user-attachments/assets/3b6d3fb4-f67f-4101-bbaa-73f0cd95e1c8"/>
 
 
 ## 1. 임베디드 시스템 프로젝트 목록
