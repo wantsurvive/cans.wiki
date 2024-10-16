@@ -112,7 +112,7 @@ Node-RED의 설치 및 기본 설정 후 성공적으로 실행되었습니다. 
 
 Node-RED의 다양한 기능을 활용하여 플로우를 구현하였습니다. 구현 과정은 외부 자료를 참고하여 실습하였습니다.
 
-> 참고 링크: (https://nodered.org/docs/getting-started/)](https://rasino.tistory.com/entry/%E3%80%90Node-RED-1%E3%80%91%EB%85%B8%EB%93%9C-%EB%A0%88%EB%93%9C%EC%9D%98-%EC%8B%9C%EC%9E%91-Start-of-Node-RED-%E2%91%A0)
+> 참고 링크: [(https://nodered.org/docs/getting-started/)](https://rasino.tistory.com/entry/%E3%80%90Node-RED-1%E3%80%91%EB%85%B8%EB%93%9C-%EB%A0%88%EB%93%9C%EC%9D%98-%EC%8B%9C%EC%9E%91-Start-of-Node-RED-%E2%91%A0)
 
 ### 실습 결과
 
