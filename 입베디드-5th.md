@@ -1,4 +1,3 @@
-아래는 요청하신 내용을 다듬은 마크다운 형식의 문서입니다.
 
 
 # Python으로 DHT11 실습 + Raspberry Pi Node-RED 설치 및 기본 실습
