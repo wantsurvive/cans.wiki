@@ -1,6 +1,6 @@
 # Raspberry Pi와 Motion을 이용한 카메라 스트리밍 설정
 
-이 문서에서는 **Raspberry Pi**에서 **Motion**을 사용하여 USB 카메라의 스트리밍을 설정하고, 이를 **Node-RED 대시보드**에 표시하는 방법을 설명합니다.
+ **Raspberry Pi**에서 **Motion**을 사용하여 USB 카메라의 스트리밍을 설정하고, 이를 **Node-RED 대시보드**에 표시하는 방법을 설명합니다.
 
 ## 준비 사항
 - Raspberry Pi (Raspberry Pi OS 설치)
