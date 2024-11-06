@@ -70,13 +70,21 @@ Node-RED 편집 화면에서 `ui_template` 노드를 찾은 후 대시보드가 
 ### 2.4 배포 및 확인
 설정을 완료한 후 `Deploy` 버튼을 눌러 설정을 저장합니다. Node-RED 대시보드에 접속하여 실시간 스트림이 표시되는지 확인합니다.
 
-## 3. 결과 확인
+## 3. 차트 추가
+대쉬보드탭노드 중 차트 노드를 DH11에 붙여서 사용 합니다.
+그룹은 온도로 분류 합니다.
+<img width="50%" src="https://github.com/user-attachments/assets/1d543d1e-6fef-4175-b1f1-89292e8a9f61"/>
+
+## 4. 결과 확인
 <img width="50%" src="https://github.com/user-attachments/assets/035f7733-4249-4306-9c77-bdab16ab0cfc"/>
 
+- 아래는 차트 추가후 결과(처음 실습할 때 차트를 빼 먹었음)
+
+<img width="50%" src="https://github.com/user-attachments/assets/390888a4-dae8-4fb6-ab6d-b38f45e0d057"/>
 - 이제 Node-RED 대시보드에서 실시간으로 USB 카메라 스트림을 확인할 수 있습니다. 
 - Motion 소프트웨어는 간단한 보안 카메라 용도로도 유용하게 사용할 수 있으며, 추가 설정을 통해 영상 감지 기능 등도 활성화할 수 있습니다.
 
-## 4. 추가 정보
+## 5. 추가 정보
 - **Motion 설정 파일**에서 다양한 옵션을 통해 스트림 품질, 감지 설정 등을 조정할 수 있습니다.
 - Node-RED 대시보드에서 다양한 `ui` 노드를 추가해 대시보드를 확장할 수 있습니다.
 
