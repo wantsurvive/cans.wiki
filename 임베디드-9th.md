@@ -81,6 +81,7 @@ Node-RED 편집 화면에서 `ui_template` 노드를 찾은 후 대시보드가 
 - 아래는 차트 추가후 결과(처음 실습할 때 차트를 빼 먹었음)
 
 <img width="50%" src="https://github.com/user-attachments/assets/390888a4-dae8-4fb6-ab6d-b38f45e0d057"/>
+
 - 이제 Node-RED 대시보드에서 실시간으로 USB 카메라 스트림을 확인할 수 있습니다. 
 - Motion 소프트웨어는 간단한 보안 카메라 용도로도 유용하게 사용할 수 있으며, 추가 설정을 통해 영상 감지 기능 등도 활성화할 수 있습니다.
 
