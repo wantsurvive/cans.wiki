@@ -105,7 +105,7 @@ geany MagicMirror/config/config.js
 
 6. `cd MagicMirror` 입력 후 `npm start`로 실행 확인
 
-   - 이 부분이 오류로 로드 중 상태로 계속 표시됨 (아직 해결 못함)
+   - 이 부분이 오류로 로드 중 상태로 계속 표시됨 (아직 해결 못함, 도움 필요)
 
 ## 4. 구글 캘린더 연동
 
