@@ -40,7 +40,7 @@ detector: {
         }
     ],
     porcupine: {
-        accessKey: "발급받은_Your_Porcupine_AccessKey_여기에_입력"
+        accessKey: "발급받은_Your_Porcupine_AccessKey"
     }
 }
 ```
@@ -78,8 +78,8 @@ detector: {
         debug: false,
         displayType: 0,
         displayDelay: 10 * 1000,   // 사진 갱신 시간 (ms 단위)
-        displayInfos: true,       // 사진 정보를 표시할지 여부
-        albums: ["행운이", "다람쥐"],
+        displayInfos: false,       // 사진 정보를 표시할지 여부
+        albums: ["앨범 이름"],
         sort: "random",          // 정렬 방식: "old", "new", "random"
         hiResolution: true,
         timeFormat: "DD/MM/YYYY HH:mm",
