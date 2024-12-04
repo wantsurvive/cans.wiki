@@ -69,7 +69,7 @@ detector: {
    - `Shift + Y`를 눌러 API 사용 설정.
    - 인터넷 창이 뜨면 로그인 후 코드를 복사하여 붙여넣기.
 
-3. `config.js` 파일 수정:
+3. `config.js` 파일 수정 추가:
 ```javascript
 {
     module: 'EXT-GooglePhotos',
