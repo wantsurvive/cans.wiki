@@ -98,7 +98,7 @@ detector: {
 ---
 
 ### 결과
-- Google Assistant와 EXT-Detector 모듈은 기능상 정상 작동.
+- Google Assistant와 EXT-Detector 모듈은 기능상 정상 작동. 하지만 기존 모듈들이 작동하지 않는 오류가 생김
 - Porcupine 관련 오류는 해결하지 못했지만 프로젝트 진행에는 무리가 없음.
 - Google Photos 모듈 추가 성공.
 
